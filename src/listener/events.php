@@ -326,7 +326,7 @@ class EventListener implements Listener{
 			$pitch = (($angle * 180) / M_PI) - 90;
 
 			if($entity instanceof NonPlayerCharacter){
-				$pk = MovePlayerPacket::create($entity->getId(), $entity->getPosition()->add(0, $entity->getEyeHeight(), 0), $pitch, $yaw, $yaw, MovePlayerPacket::MODE_NORMAL, $entity->onGround, 0, 0, 0, 0);
+				$pk = MovePlayerPacket::create($entity->getId(), $entity->getPosition()->add(0, $entity->getEyeHeight(), 0), $pitch, $yaw, $yaw, MovePlayerPacket::MODE_NORMAL, $entity->onGround, 0, null, 0);
 				$player->getNetworkSession()->sendDataPacket($pk);
 			}
 		}

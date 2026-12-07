@@ -24,7 +24,7 @@ declare(strict_types=1);
 
 namespace Nicholass003\TopStats\Command\SubCommand;
 
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\CortexPE\Commando\args\RawStringArgument;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\CortexPE\Commando\args\RawStringArgument;
 use Nicholass003\TopStats\Database\SQLInterface;
 use pocketmine\command\CommandSender;
 use pocketmine\utils\TextFormat;

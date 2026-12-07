@@ -24,9 +24,9 @@ declare(strict_types=1);
 
 namespace Nicholass003\TopStats\Listener;
 
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\Nicholass003\Textify\Lib\Model\Action;
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\Nicholass003\Textify\Lib\Model\NonPlayerCharacter;
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\Nicholass003\Textify\Lib\Model\Text;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\Nicholass003\Textify\Lib\Model\Action;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\Nicholass003\Textify\Lib\Model\NonPlayerCharacter;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\Nicholass003\Textify\Lib\Model\Text;
 use Nicholass003\TopStats\Database\Data\DataAction;
 use Nicholass003\TopStats\Database\Data\DataType;
 use Nicholass003\TopStats\Leaderboard\LeaderboardManager;
@@ -326,7 +326,7 @@ class EventListener implements Listener{
 			$pitch = (($angle * 180) / M_PI) - 90;
 
 			if($entity instanceof NonPlayerCharacter){
-				$pk = MovePlayerPacket::create($entity->getId(), $entity->getPosition()->add(0, $entity->getEyeHeight(), 0), $pitch, $yaw, $yaw, MovePlayerPacket::MODE_NORMAL, $entity->onGround, 0, 0, 0, 0);
+				$pk = MovePlayerPacket::create($entity->getId(), $entity->getPosition()->add(0, $entity->getEyeHeight(), 0), $pitch, $yaw, $yaw, MovePlayerPacket::MODE_NORMAL, $entity->onGround, 0, null, 0);
 				$player->getNetworkSession()->sendDataPacket($pk);
 			}
 		}

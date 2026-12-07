@@ -24,12 +24,12 @@ declare(strict_types=1);
 
 namespace Nicholass003\TopStats;
 
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\bStats\PocketmineMp\Metrics;
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\CortexPE\Commando\PacketHooker;
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\DaPigGuy\libPiggyEconomy\libPiggyEconomy;
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\DaPigGuy\libPiggyEconomy\providers\EconomyProvider;
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\JackMD\UpdateNotifier\UpdateNotifier;
-use Nicholass003\TopStats\libs\_554c9147dd0153e8\Nicholass003\Textify\Lib\TextifyFactory;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\bStats\PocketmineMp\Metrics;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\CortexPE\Commando\PacketHooker;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\DaPigGuy\libPiggyEconomy\libPiggyEconomy;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\DaPigGuy\libPiggyEconomy\providers\EconomyProvider;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\JackMD\UpdateNotifier\UpdateNotifier;
+use Nicholass003\TopStats\libs\_f794ea87e2a1c938\Nicholass003\Textify\Lib\TextifyFactory;
 use Nicholass003\TopStats\Command\TopStatsCommand;
 use Nicholass003\TopStats\Database\Data\DataType;
 use Nicholass003\TopStats\Database\IDatabase;

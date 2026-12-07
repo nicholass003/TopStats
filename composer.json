@@ -3,7 +3,7 @@
     "description": "A TopStats plugin for PocketMine-MP.",
     "type": "project",
     "require": {
-        "pocketmine/pocketmine-mp": "^5.0.0",
+        "axolotl-pm/pocketmine-mp": "^5.0.0",
         "dapigguy/libpiggyeconomy": "^3.0.3",
         "ifera-mc/update-notifier": "dev-master",
         "paroxity/commando": "dev-master",
